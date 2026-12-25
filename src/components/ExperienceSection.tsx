@@ -7,43 +7,43 @@ const experiences = [
     role: "Visiting Faculty Member",
     company: "Bower School",
     period: "Jul 2026 - Present",
-    description: ""
+    description: "Teaching entrepreneurship to classes 6–10 at Narayana schools in Delhi NCR."
   },
   {
     role: "Co-Founder",
     company: "Dehix",
     period: "Apr 2024 - Present",
-    description: "Dehix is a decentralised freelance platform where we are trying to solve the problem came up with the Decentralised work culture using decentralised technology. Tech Stack: React.js, Node.js and more."
+    description: "Building a trust platform for hiring and professional profiles, where skills and past work can be verified. Stack includes React and Node.js."
   },
   {
     role: "Technical Consultant",
     company: "Tapovan AI",
     period: "Apr 2025 - Jul 2025",
-    description: "Working and understanding on multiple subnets. Setting up miners, working towards creating new subnets."
+    description: "Set up miners, worked across multiple subnets and helped plan new ones."
   },
   {
     role: "Technical Consultant",
     company: "SPLIT Chennai",
     period: "Feb 2024 - Dec 2024",
-    description: "Working as technical consultant for Sweden based person employment compatibility assessment system, which is used by most of the Swedish organisations. Main tech stack here is React and frontend related packages."
-  },
-  {
-    role: "Technical Co-founder",
-    company: "D Frame Foundation",
-    period: "Jun 2022 - Apr 2024",
-    description: "Dframe is base-data layer project where we are collecting user data while monetizing the user and create whole data pool for upcoming project using the web3 technology. Tech Stack: CSS, MongoDB and more."
-  },
-  {
-    role: "Blockchain Developer",
-    company: "Mahadev Blockchain Platform [mDev]",
-    period: "Apr 2022 - Jul 2023",
-    description: "mDev was a layer 1 Blockchain project trying to create mobile devices compatible Blockchains. As a Blockchain engineer, my role was the implementation of this layer 1 using Golang, taking inspiration from Ethereum."
+    description: "Worked on the frontend of an employment compatibility assessment system for a client in Sweden, mainly in React."
   },
   {
     role: "Frontend Developer",
     company: "Make My Energy",
     period: "Dec 2022 - May 2023",
-    description: "Australian startup project focused on solar energy. Requirement was to create a lead generation platform. Worked as frontend lead dealing with complex user inputs for tax benefits and subsidies."
+    description: "Led the frontend of a lead-generation platform for an Australian solar startup, handling complex inputs for tax benefits and subsidies."
+  },
+  {
+    role: "Technical Co-founder",
+    company: "D Frame Foundation",
+    period: "Jun 2022 - Apr 2024",
+    description: "Built a Web3 data layer that let users share their data and earn from it. Stack included MongoDB."
+  },
+  {
+    role: "Blockchain Developer",
+    company: "Mahadev Blockchain Platform [mDev]",
+    period: "Apr 2022 - Jul 2023",
+    description: "Worked in Go on a layer 1 blockchain light enough for mobile devices, taking inspiration from Ethereum."
   }
 ];
 
@@ -63,7 +63,7 @@ export function ExperienceSection() {
               Timeline
             </motion.h2>
             <p className="text-muted-foreground text-lg max-w-sm">
-              Over a decade of engineering excellence, building protocols and platforms that scale.
+              Building protocols, products and platforms since 2022.
             </p>
           </div>
         </div>

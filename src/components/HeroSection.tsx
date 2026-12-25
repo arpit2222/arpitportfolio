@@ -22,7 +22,7 @@ export function HeroSection() {
           </motion.h1>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-12 w-full pb-12 z-20">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-12 w-full pb-28 z-20">
           <motion.div 
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
