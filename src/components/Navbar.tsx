@@ -1,9 +1,10 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code2, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { useEffect, useState } from "react";
 
 export function Navbar() {
@@ -28,8 +29,8 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-          <Code2 className="text-primary w-8 h-8 group-hover:rotate-12 transition-transform" />
-          <span className="font-bold text-xl tracking-tighter">Arpit.dev</span>
+          <Logo className="text-primary w-7 h-7 group-hover:-translate-y-0.5 transition-transform" />
+          <span className="font-bold text-xl tracking-tighter">techarpit</span>
         </Link>
         
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground">
