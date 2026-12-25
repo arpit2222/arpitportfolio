@@ -7,7 +7,7 @@ const experiences = [
     role: "Visiting Faculty Member",
     company: "Bower School",
     period: "Jul 2026 - Present",
-    description: "Teaching entrepreneurship to classes 6–10 at Narayana schools in Delhi NCR."
+    description: "Teaching entrepreneurship to school students in classes 6–10."
   },
   {
     role: "Co-Founder",
